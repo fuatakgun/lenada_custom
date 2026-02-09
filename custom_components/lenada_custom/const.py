@@ -6,7 +6,7 @@ from leneda.obis_codes import ObisCode
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 
-DOMAIN = "leneda"
+DOMAIN = "leneda_custom"
 
 CONF_API_TOKEN = "api_token"
 CONF_ENERGY_ID = "energy_id"
