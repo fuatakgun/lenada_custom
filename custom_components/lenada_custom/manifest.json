@@ -1,6 +1,6 @@
 {
-  "domain": "leneda",
-  "name": "Luxembourg Lenada Energy Integration",
+  "domain": "leneda_custom",
+  "name": "Luxembourg Leneda Energy Integration",
   "codeowners": ["@fuatakgun","@fedus"],
   "config_flow": true,
   "dependencies": ["recorder"],
