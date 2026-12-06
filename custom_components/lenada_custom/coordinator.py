@@ -27,6 +27,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryAuthFailed
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 from homeassistant.util import dt as dt_util
+from homeassistant.util.unit_conversion import EnergyConverter
 
 from .const import (
     CONF_API_TOKEN,
@@ -280,6 +281,7 @@ class LenedaCoordinator(DataUpdateCoordinator[dict[str, dict[str, Any]]]):
                     source=DOMAIN,
                     statistic_id=statistic_id,
                     unit_of_measurement=UnitOfEnergy.KILO_WATT_HOUR,
+                    unit_class=EnergyConverter.UNIT_CLASS,
                 ),
                 statistics,
             )
